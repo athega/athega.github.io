@@ -120,6 +120,11 @@ genereras från `sitemap.xml.liquid`, `robots.txt.liquid` och `blogg/feed.xml.li
 Genererade resurser som `assets/site.js.liquid` har
 `eleventyExcludeFromCollections: true` så att de inte hamnar i sitemap.
 
+När flera adresser ska visa samma sida kan du ange `canonicalPath` i sidans
+data. Den sökvägen används för `canonical` och `og:url` och är den enda som
+tas med i sitemap. Behåll alla adressvarianter för Optibberas svenska
+integritetspolicy så att länkar från App Store och Google Play fungerar.
+
 Startsidan och Om oss har JSON-LD av typen `Organization`, med samma stabila
 `@id`, från `_data/organization.json`. Håll uppgifterna i takt med de synliga
 bolagsuppgifterna och kontakten i sidfoten. Lägg bara till verifierade uppgifter.

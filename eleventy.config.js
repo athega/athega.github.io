@@ -55,10 +55,11 @@ export default function(eleventyConfig) {
     return archiveRedirects(redirects, archives);
   });
 
-  // Sidor som ska med i sitemap.xml: allt utom 404
+  // Ta bara med huvudadressen när flera adresser visar samma innehåll.
   eleventyConfig.addCollection("sitemapPages", function(collection) {
     return collection.getAll().filter((item) => {
-      return item.url && item.url !== "/404.html" && item.data.sitemap !== false;
+      return item.url && item.url !== "/404.html" && item.data.sitemap !== false
+        && (!item.data.canonicalPath || item.data.canonicalPath === item.url);
     });
   });
 

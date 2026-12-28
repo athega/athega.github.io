@@ -8,10 +8,11 @@
     <meta property="og:title" content="{% if title %}{{ title | escape }} — Athega{% else %}Athega — Teknik som gör verklig skillnad{% endif %}">
     <meta property="og:description" content="{{ description | default: excerpt | default: 'Athega hjälper svenska företag att bygga, förstå och förbättra digitala produkter med modern mjukvaruteknik och AI.' | escape }}">
     {% if page.url %}
+    {% assign preferredPath = canonicalPath | default: page.url | removeHtmlExtension %}
     {% unless no_canonical %}
-    <link rel="canonical" href="{{ site.url }}{{ page.url | removeHtmlExtension }}">
+    <link rel="canonical" href="{{ site.url }}{{ preferredPath }}">
     {% endunless %}
-    <meta property="og:url" content="{{ site.url }}{{ page.url | removeHtmlExtension }}">
+    <meta property="og:url" content="{{ site.url }}{{ preferredPath }}">
     {% endif %}
     <meta property="og:type" content="{% if layout == 'post' %}article{% else %}website{% endif %}">
     <meta property="og:site_name" content="Athega">
