@@ -1,0 +1,36 @@
+Blogg: Efter tjugo år med samma system byggde vi vårt eget (2026-12-28)
+
+HUVUDBILD OCH TEASER: assets/blog/2026-12-28-efter-tjugo-ar-byggde-vi-vart-eget/huvudbild.webp
+Budskap: Något konceptuellt gammalt och vedertaget för tidrapportering ersätts av något nytt, avskalat och exakt.
+Uttryck: Konceptuellt redaktionellt stillebenfoto i liggande 3:2 i lugnt nordiskt dagsljus på ljus, matt kalksten.
+Prompt: Iconic, quiet, museum-grade conceptual editorial still-life photograph, landscape 3:2, on pale matte limestone in soft Nordic daylight. Left (slightly further back): a heavy, weathered dark slate-grey vintage mechanical office punch clock with a blank cream paper timecard in the top slot and clean dial hands with no numbers or text. Right (closer in crisp focus): a slim, precision-milled Scandinavian minimalist object in matte warm-ivory and bead-blasted aluminum with five clean parallel tracks and a single burnt Athega-orange (#ff6600) machined accent tile sitting flush in alignment. Generous negative space, zero text, logos, neon or desk clutter.
+
+---
+
+BRÖDTEXTBILD: assets/blog/2026-12-28-efter-tjugo-ar-byggde-vi-vart-eget/ada-granskar-tidrapport.webp
+Framtagen med bildbrief och prompt från Codex (GPT-6.3-Astra) utifrån Athegas designmanual.
+
+Sida och avsnitt:
+Blogginlägget ”Efter tjugo år med samma system byggde vi vårt eget”, avsnittet ”AI i fokus även i användningen”.
+
+Budskap:
+AI kan förbereda veckans tidrapport, men människan avgör om förslaget stämmer innan det sparas.
+
+Handling:
+Ada granskar en orange, rektangulär tidsbricka som hon håller strax framför en motsvarande ledig plats i en stor veckovy innan hon bestämmer sig för att sätta den på plats.
+
+Resultat:
+En nästan färdig, lättöverskådlig tidrapport. De redan godkända timmarna är dämpat blå. Den orange brickan är fortfarande ett förslag.
+
+Figurer och roller:
+Ada är ensam huvudfigur. Kopparröd hårknut med penna, runda glasögon, vit arbetsjacka utan märken, orange scarf, mörka byxor och svarta platta skor.
+
+Komposition, placering och format:
+Ada till vänster i trekvartsprofil vänd mot en femkolumns veckotavla på stativ till höger. Centrerad över brödtextens bredd i avsnittet ”AI i fokus även i användningen”. Liggande 3:2, WebP, rent vit bakgrund #ffffff med mjuka kontaktskuggor och minst 7 % luft runt motivet.
+
+Referenser:
+1. docs/designmanual/assets/karaktarer.png
+2. assets/img/manual-home-maskinen-futuristisk.webp
+
+Slutlig prompt (genererad i tre iterationer tills ram, brickans riktning och blockhöjder satt):
+Create a finished editorial illustration for a Swedish software consultancy's blog article about building and using a simple, AI-assisted time reporting application. Landscape 3:2, pure white #ffffff background. Use karaktarer.png for Ada's exact identity, proportions, hairstyle, glasses and unmarked clothing, and manual-home-maskinen-futuristisk.webp for ink line quality, warm ivory-white frame, muted blue-grey (#6b7f8a) components and Athega-orange (#ff6600) accents (without reproducing the machine, pipes or puzzle piece). Ada stands on the left in three-quarter view facing right, holding a vivid Athega-orange rectangular time tile in both hands just in front of and slightly left of a matching thin orange-outlined empty slot on an oversized five-column weekly timesheet board with varied muted-blue blocks and a simple two-handed analogue clock symbol in the upper corner. Generous white space around the entire scene, anatomically natural hands and stance, no text, numerals, logos, emblems or extra figures.
